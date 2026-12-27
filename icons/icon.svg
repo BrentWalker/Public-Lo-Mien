@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#424C60"/><stop offset="1" stop-color="#313043"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.62" r="0.5"><stop offset="0" stop-color="#57556F"/><stop offset="1" stop-color="#57556F" stop-opacity="0"/></radialGradient>
+    <clipPath id="broth"><ellipse cx="256" cy="282" rx="160" ry="66"/></clipPath>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <ellipse cx="256" cy="310" rx="240" ry="190" fill="url(#glow)"/>
+  <ellipse cx="256" cy="436" rx="150" ry="22" fill="#313043" opacity="0.7"/>
+  <path d="M70 282 Q76 424 256 432 Q436 424 442 282 Z" fill="#7EB3D2"/>
+  <ellipse cx="256" cy="282" rx="186" ry="82" fill="#7EB3D2"/>
+  <ellipse cx="256" cy="282" rx="160" ry="66" fill="#313043"/>
+  <g clip-path="url(#broth)" fill="none" stroke="#FFFFFF" stroke-linecap="round">
+    <path d="M80 250 q26 -26 52 0 t52 0 t52 0 t52 0 t52 0 t52 0 t52 0" stroke-width="13"/>
+    <path d="M70 278 q26 -26 52 0 t52 0 t52 0 t52 0 t52 0 t52 0 t52 0 t52 0" stroke-width="13" stroke="#ADCFDE"/>
+    <path d="M80 306 q26 -26 52 0 t52 0 t52 0 t52 0 t52 0 t52 0 t52 0" stroke-width="13"/>
+    <path d="M70 334 q26 -26 52 0 t52 0 t52 0 t52 0 t52 0 t52 0 t52 0 t52 0" stroke-width="13" stroke="#ADCFDE"/>
+  </g>
+  <ellipse cx="256" cy="282" rx="184" ry="80" fill="none" stroke="#ADCFDE" stroke-width="4"/>
+  <path d="M250 300 C232 250 270 222 252 180 C240 150 262 128 276 112" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round"/>
+  <path d="M268 300 C254 258 290 230 274 186 C264 158 284 136 296 122" fill="none" stroke="#ADCFDE" stroke-width="11" stroke-linecap="round"/>
+  <line x1="448" y1="54" x2="262" y2="124" stroke="#ADCFDE" stroke-width="14" stroke-linecap="round"/>
+  <line x1="458" y1="86" x2="276" y2="138" stroke="#ADCFDE" stroke-width="14" stroke-linecap="round"/>
+</svg>

@@ -12,7 +12,7 @@ Backgrounds and text use ink #313043, slate #424C60, purple #57556F and white. A
 
 ## Links
 
-- Live web version (GitHub Pages): https://brentwalker.github.io/public-lo-mien/
+- Live web version (GitHub Pages): https://brentwalker.github.io/Public-Lo-Mien/
 - Working web prototype in Claude: https://claude.ai/artifact/5RCBfUZVvVJMdnjzFVxTBG
 - Design canvas (approved layout E, two screens): https://claude.ai/artifact/Wv9RiGZiCJsBMN86PV3ZGQ
 - Plan doc (modes, sources, license rules, roadmap): https://claude.ai/artifact/9w5eW7rj9G1HgpJaJowMGv
